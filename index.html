@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Daftar harga IC scrap berdasarkan grade - ZWETTA E-SCRAP.">
+  <title>Daftar Harga IC Scrap | ZWETTA E-SCRAP</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#" aria-label="ZWETTA E-SCRAP">
+      <span class="brand-mark">Z</span>
+      <span>ZWETTA <b>E-SCRAP</b></span>
+    </a>
+    <span class="top-label">PRICE LIST</span>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <div class="eyebrow"><span class="dot"></span> INFORMASI HARGA SCRAP</div>
+      <h1>Daftar Harga <span>IC Scrap</span></h1>
+      <p>Lihat harga berdasarkan grade dengan mudah dan praktis.</p>
+    </section>
+
+    <section class="price-card" aria-labelledby="price-title">
+      <div class="card-head">
+        <div>
+          <h2 id="price-title">Harga berdasarkan grade</h2>
+          <p class="muted">Pilih atau cari grade IC yang ingin dilihat.</p>
+        </div>
+        <span class="live-tag">DAFTAR HARGA</span>
+      </div>
+
+      <label class="search-wrap" for="searchInput">
+        <span aria-hidden="true">⌕</span>
+        <input id="searchInput" type="search" placeholder="Cari grade, contoh: A+++ 128" autocomplete="off">
+      </label>
+
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>GRADE</th><th>KATEGORI</th><th class="price-col">HARGA</th></tr></thead>
+          <tbody id="priceBody">
+            <tr><td colspan="3" class="loading">Memuat daftar harga...</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p id="emptyState" class="empty" hidden>Grade tidak ditemukan.</p>
+
+      <div class="update-row">
+        <span>Terakhir diperbarui</span>
+        <strong id="lastUpdated">—</strong>
+      </div>
+    </section>
+
+    <aside class="notice">
+      <strong>Informasi untuk konsumen</strong>
+      <p>Harga yang tercantum merupakan informasi awal. Harga akhir dapat mengikuti hasil pemeriksaan jenis, kondisi, jumlah, dan kesesuaian grade barang.</p>
+    </aside>
+  </main>
+
+  <footer>
+    <span>© <span id="year"></span> ZWETTA E-SCRAP</span>
+    <span>Informasi harga IC Scrap</span>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>

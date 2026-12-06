@@ -1,0 +1,77 @@
+{
+  "currency": "IDR",
+  "unit": "per item (ubah jika standar pembeli berbeda)",
+  "lastUpdated": "2026-12-06",
+  "prices": [
+    {
+      "grade": "A+++ 512",
+      "price": 450000,
+      "category": "IC"
+    },
+    {
+      "grade": "A+++ 256",
+      "price": 370000,
+      "category": "IC"
+    },
+    {
+      "grade": "A+++ 128",
+      "price": 270000,
+      "category": "IC"
+    },
+    {
+      "grade": "A+++ 64",
+      "price": 200000,
+      "category": "IC"
+    },
+    {
+      "grade": "A++ 32A",
+      "price": 50000,
+      "category": "IC"
+    },
+    {
+      "grade": "A++ 32B",
+      "price": 45000,
+      "category": "IC"
+    },
+    {
+      "grade": "A++ 16",
+      "price": 25000,
+      "category": "IC"
+    },
+    {
+      "grade": "A+-A",
+      "price": 18000,
+      "category": "IC"
+    },
+    {
+      "grade": "A+-B",
+      "price": 18000,
+      "category": "IC"
+    },
+    {
+      "grade": "A+",
+      "price": 10000,
+      "category": "IC"
+    },
+    {
+      "grade": "A + Samsung",
+      "price": 10000,
+      "category": "IC"
+    },
+    {
+      "grade": "AB",
+      "price": 10000,
+      "category": "IC"
+    },
+    {
+      "grade": "Samsung PB",
+      "price": 10000,
+      "category": "IC"
+    },
+    {
+      "grade": "C",
+      "price": 5000,
+      "category": "IC"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+ZWETTA E-SCRAP - PANDUAN MENGUBAH HARGA
+
+ISI FOLDER
+- index.html  : halaman website
+- style.css   : desain website
+- script.js   : fungsi pencarian dan tampilan harga
+- harga.json  : data harga yang dapat kamu ubah
+
+CARA MENGUBAH HARGA
+1. Buka file harga.json menggunakan Notepad atau VS Code.
+2. Ubah angka pada bagian "price".
+3. Ubah "lastUpdated" sesuai tanggal pembaruan (format YYYY-MM-DD).
+4. Simpan file.
+5. Unggah kembali harga.json ke hosting untuk mengganti data harga lama.
+
+CONTOH:
+{"grade": "A+++ 512", "price": 450000, "category": "IC"}
+
+Ganti 450000 dengan harga baru tanpa tanda titik atau tulisan Rp.
+Jangan menghapus tanda kutip, koma, kurung kurawal, atau struktur JSON.
+Untuk menambah grade, salin satu baris objek grade lalu ubah nama dan harganya.
+
+CATATAN PENTING
+- Harga awal dalam file ini adalah contoh berdasarkan daftar yang dibahas.
+- Konfirmasi satuan, nominal, dan standar grade kepada calon buyer sebelum dipublikasikan.
+- Website membaca harga.json. Untuk melihat perubahan, unggah file terbaru ke hosting.
+- Agar fetch harga.json berfungsi, jalankan website melalui web server/hosting
+  (misalnya GitHub Pages), bukan dengan membuka file index.html langsung via file://.
+- Ini website katalog harga saja; tidak ada login admin dan tidak ada transaksi online.
