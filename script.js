@@ -49,6 +49,41 @@ async function loadPrices() {
   }
 }
 
+// WHATSAPP POPUP ZWETTA E-SCRAP
+
+const waNumber = "62895428423781";
+
+const waPopup = document.getElementById("waPopup");
+const waToggle = document.getElementById("waToggle");
+const waClose = document.getElementById("waClose");
+const waStart = document.getElementById("waStart");
+
+if (waPopup && waToggle && waClose && waStart) {
+
+  // Membuka dan menutup popup
+  waToggle.addEventListener("click", function () {
+    waPopup.classList.toggle("active");
+  });
+
+  // Tombol tutup popup
+  waClose.addEventListener("click", function () {
+    waPopup.classList.remove("active");
+  });
+
+  // Mengarahkan pengunjung ke WhatsApp
+  waStart.addEventListener("click", function () {
+    const message = encodeURIComponent(
+      "Halo ZWETTA E-SCRAP, saya ingin bertanya mengenai harga IC scrap."
+    );
+
+    window.open(
+      "https://wa.me/" + waNumber + "?text=" + message,
+      "_blank"
+    );
+  });
+
+}
+
 searchInput.addEventListener("input", event => renderPrices(event.target.value));
 document.getElementById("year").textContent = new Date().getFullYear();
 loadPrices();
